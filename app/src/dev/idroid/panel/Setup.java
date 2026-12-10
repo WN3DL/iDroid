@@ -125,7 +125,7 @@ final class Setup {
      * ikernel uses is older (pidfd_getfd, 5.6, with a fallback). Not tried below 6.1.
      */
     static int kernelMinor(boolean pauth) {
-        return pauth ? 13 : 10;
+        return 10;
     }
 
     static boolean kernelOk(boolean pauth) {
